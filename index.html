@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Music</title>
+
+    <style>
+        body{
+            background: #EEAECA;
+            background: linear-gradient(309deg,rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+        }
+        .header {
+            text-align: center;
+        }
+
+        .header__low {
+            text-align: center;
+        }
+
+        .grid__trend {
+            width: 50%;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-gap: 10px;
+        }
+
+        .grid__artists {
+            margin-top: 20px;
+            width: 50%;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-gap: 10px;
+        }
+
+        .for__you {
+            position: fixed;
+            right: 0;
+            top: 0;
+        }
+
+        .artist__name__for__you {
+            position: relative;
+            text-align: center;
+            top: 180px;
+        }
+
+        .for__you__next {
+
+        }
+
+        .card__for__you {
+            background: #FFFFFF;
+            box-shadow: 0 0 5px gray;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px;
+            width: 200px;
+            height: 200px;
+        }
+
+        .card {
+            background: #FFFFFF;
+            position: relative;
+            box-shadow: 0 0 5px gray;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px;
+            margin: 0 auto;
+            width: 200px;
+            height: 200px;
+        }
+
+        .card__title {
+            font-size: 24px;
+            color: #323232;
+            margin-bottom: 10px;
+        }
+
+        .card__time {
+            font-size: 14px;
+            color: #323232;
+            margin-bottom: 6px;
+        }
+
+        .card__content {
+            font-size: 18px;
+            color: #323232;
+        }
+
+        .card__num {
+            position: absolute;
+            top: 0;
+            left: 0;
+            padding: 7px;
+            font-size: 18px;
+            background: red;
+            color: white;
+            border-radius: 20px 0 20px 0;
+        }
+
+        .info {
+            position: relative;
+            top: 110px;
+            left: 5px;
+        }
+
+        .card__artist {
+            background: #FFFFFF;
+            position: relative;
+            box-shadow: 0 0 5px gray;
+            display: inline-block;
+            border-radius: 20px;
+            padding: 10px;
+            margin: 0 auto;
+            width: 150px;
+            height: 150px;
+        }
+
+        .artist__name {
+            position: relative;
+            text-align: center;
+            top: 130px;
+        }
+
+        .btn__add {
+            position: relative;
+            display: inline-block;
+            width: 150px;
+            height: 50px;
+            padding: 10px;
+            margin: 0 auto;
+        }
+
+        .dropbtn {
+            box-shadow: 0 0 5px gray;
+            border-radius: 20px;
+            padding: 16px;
+            font-size: 16px;
+            border: none;
+        }
+
+        .dropdown {
+              position: relative;
+              display: inline-block;
+        }
+
+        .dropdown__content {
+              display: none;
+              border-radius: 20px;
+              position: absolute;
+              background-color: #f1f1f1;
+              min-width: 160px;
+              box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.2);
+              z-index: 1;
+        }
+
+        .dropdown__content a {
+              color: black;
+              padding: 12px 16px;
+              text-decoration: none;
+              display: block;
+        }
+
+        .dropdown:hover .dropdown__content {display: block;}
+    </style>
+</head>
+<body>
+    <div class="dropdown">
+      <button class="dropbtn">Меню</button>
+          <div class="dropdown__content">
+            <a href="/123">В тренде</a>
+            <a href="/123">Ваша музыка</a>
+            <a href="/123">Любимое</a>
+          </div>
+    </div> 
+    <h1 class="header">Музыка</h1>
+    <h2 class="header__low">В тренде</h2>
+    <div class="grid__trend">
+
+        <div class="card">           
+            <div class="card__num">#1</div>
+            <div class="info">
+                <div class="card__title">The Eminem Show</div>
+                <div class="card__time">2002</div>
+                <div class="card__content">Eminem</div>
+            </div>   
+        </div>
+
+        <div class="card">
+            <div class="card__num">#2</div>
+            <div class="info">
+                <div class="card__title">2001</div>
+                <div class="card__time">2008</div>
+                <div class="card__content">Dr. Dre</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card__num">#3</div>
+            <div class="info">
+                <div class="card__title">Graduation</div>
+                <div class="card__time">2007</div>
+                <div class="card__content">Kanye West</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card__num">#4</div>
+            <div class="info">
+                <div class="card__title">Laugh Now</div>
+                <div class="card__time">2006</div>
+                <div class="card__content">Ice Cube</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card__num">#5</div>
+            <div class="info">
+                <div class="card__title">Hell: The Sequel</div>
+                <div class="card__time">2011</div>
+                <div class="card__content">Bad Meets Evil</div>
+            </div>
+        </div>
+
+        <div class="card">
+            <div class="card__num">#6</div>
+            <div class="info">
+                <div class="card__title">Tha Carter III</div>
+                <div class="card__time">2008</div>
+                <div class="card__content">Lil Wayne</div>
+            </div>
+        </div>
+    </div>
+
+    <h2 class="header__low">Новые исполнители</h2>
+
+    <div data-conteiner="1" class="grid__artists">
+        <div class="card__artist">
+            <div class="artist__name">Timbaland</div>
+        </div>
+
+        <div class="card__artist">
+            <div class="artist__name">NEFFEX</div>
+        </div>
+
+        <div class="card__artist">
+            <div class="artist__name">Snoop Dogg</div>
+        </div>
+        <button data-action="add" data-target="1" class="btn__add">Ещё</button>
+    </div>
+
+    <div class="for__you">
+        <h3>Возможно вам понравится</h3>
+        <div class="card__for__you">
+            <div class="artist__name__for__you">NF</div>
+        </div>
+        <div class="for__you__next"><a href="/456">Перейти</a></div>
+    </div>
+
+    <div class="footer">
+        <a href="/123">Coming soon...</a>
+    </div>
+
+    <script>
+        const btn = document.querySelectorAll('[data-action]')
+        const conteiner = document.querySelectorAll('[data-conteiner]')
+        btn.forEach((i, index) => {
+            i.addEventListener('click', () => {
+                const conNum = i.dataset['target']
+                const con = Array.from(conteiner).find(i => i.dataset['conteiner'] === conNum)
+
+                const el = document.createElement('div')
+                el.innerHTML = '<div class="card__artist">\n'+
+                    '<div class="artist__name">Name</div>\n' +
+                    '</div>'
+                con.insertBefore(el, i)
+            })
+        })
+    </script>
+</body>
+</html>
